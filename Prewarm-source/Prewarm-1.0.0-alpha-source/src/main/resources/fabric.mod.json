@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "prewarm",
+	"version": "${version}",
+	"name": "Prewarm",
+	"description": "Safely warms entity renderer classes and entity texture file access in the background before first use on Fabric 26.3.",
+	"authors": [
+		"Danako456"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/prewarm/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.prewarm.client.PrewarmClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "prewarm.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
