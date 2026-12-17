@@ -10,7 +10,7 @@
 [![Loader](https://img.shields.io/badge/Loader-Fabric-4DA3FF?style=flat-square)](https://fabricmc.net/)
 [![Java](https://img.shields.io/badge/Java-25-E76F00?style=flat-square)](https://openjdk.org/)
 [![License](https://img.shields.io/badge/License-CC0_1.0-A06BFF?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.0.0--alpha-4DA3FF?style=flat-square)](Prewarm-source/Prewarm-1.0.0-alpha-source)
+[![Version](https://img.shields.io/badge/Version-1.0.0--alpha-4DA3FF?style=flat-square)](https://github.com/MrDanako/prewarm/releases/tag/v1.0.0-alpha)
 [![Status](https://img.shields.io/badge/Status-Alpha-F2C94C?style=flat-square)](Prewarm-source/Prewarm-1.0.0-alpha-source)
 [![Environment](https://img.shields.io/badge/Environment--client--only-2EE6C8?style=flat-square)](#install)
 
@@ -56,9 +56,9 @@ The goal: reduce the one-time hitch when a new entity type first appears.
 
 ## ⬇️ Install
 
-1. Take the JAR from
-   [`Prewarm-source/Prewarm-1.0.0-alpha-source/release/`](Prewarm-source/Prewarm-1.0.0-alpha-source/release)
-   → `Prewarm-1.0.0-alpha-Danako456.jar`
+1. Download [`Prewarm-1.0.0-alpha-Danako456.jar`](https://github.com/MrDanako/prewarm/releases/download/v1.0.0-alpha/Prewarm-1.0.0-alpha-Danako456.jar)
+   from the [**Releases** page](https://github.com/MrDanako/prewarm/releases)
+   (or take it from [`release/`](Prewarm-source/Prewarm-1.0.0-alpha-source/release) in the repo)
 2. Drop it into your client's `mods` folder.
 3. Launch the game — that's it.
 
